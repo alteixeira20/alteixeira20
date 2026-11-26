@@ -65,6 +65,6 @@ My foundation comes from the **42 Porto Common Core**, with hands-on work in Uni
 
 ## Connect
 
-[Portfolio](https://alexandreteixeira.dev/) · [LinkedIn](https://www.linkedin.com/in/alexandreteixeira20/) · [GitHub](https://github.com/alteixeira20)
+[Portfolio](https://alexandreteixeira.dev/) · [LinkedIn](https://www.linkedin.com/in/alexandreteixeira20/) · [GitHub](https://github.com/alteixeira20) · [Sponsor my work](https://github.com/sponsors/alteixeira20)
 
 <sub>Areas: 42porto · 42Porto · 42 Network · 42 Portugal · software engineering · monolith decomposition · modular software architecture · AI agent harnesses · autonomous coding agents · MCP · open-source maintenance · test automation · Linux systems programming</sub>
